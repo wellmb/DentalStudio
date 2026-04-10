@@ -1,0 +1,22 @@
+/* 404 */
+/* 404 */
+.page-error {
+  text-align: center;
+  padding: 6rem 1rem;
+  max-width: 28rem;
+  margin: 0 auto;
+}
+
+.page-error .eyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.page-error p {
+  color: var(--muted);
+  margin: 0.75rem 0 0;
+}
+
+.page-error .btn {
+  margin-top: 2rem;
+}
+

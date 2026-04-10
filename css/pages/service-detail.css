@@ -1,0 +1,99 @@
+/* Услуга (services/*.html) */
+/* Service detail */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--accent-hover);
+  text-decoration: none;
+  margin-bottom: 2rem;
+  transition: all var(--t) var(--ease);
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .back-link:hover {
+    transform: translateX(-1px);
+  }
+}
+
+.service-prose {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-section);
+  background: rgb(236 253 245 / 0.65);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: #334155;
+  box-shadow: var(--shadow-section);
+}
+
+@media (min-width: 640px) {
+  .service-prose {
+    padding: 2rem;
+  }
+}
+
+.highlight-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.highlight-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.9375rem;
+  color: #334155;
+}
+
+.highlight-badge {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  font-size: 0.65rem;
+}
+
+.service-cta {
+  margin-top: 3.5rem;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-section);
+  background: #fff;
+  box-shadow: var(--shadow-section);
+}
+
+@media (min-width: 640px) {
+  .service-cta {
+    padding: 2rem;
+  }
+}
+
+.service-cta p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.service-cta .btn {
+  margin-top: 1.5rem;
+}
+
