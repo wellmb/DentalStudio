@@ -7,14 +7,15 @@
       name="description"
       content="Терапия, ортодонтия и имплантация в DentalStudio. Подробные страницы по каждому направлению."
     />
-    <title>Услуги — DentalStudio</title>
+    <title>Услуги | DentalStudio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages/services.css" />
   </head>
   <body data-root="" data-nav="services">
     <div id="site-header"></div>
@@ -30,17 +31,32 @@
 
       <div class="card-grid card-grid--3">
         <article class="card">
-          <h2 class="card__title">Терапия</h2>
+          <div class="card__title-row">
+            <span class="card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <h2 class="card__title">Терапия</h2>
+          </div>
           <p class="card__text">Лечение кариеса, реставрации, эндодонтия под микроскопом.</p>
           <a class="card__link" href="services/therapy.html">Подробнее →</a>
         </article>
         <article class="card">
-          <h2 class="card__title">Ортодонтия</h2>
+          <div class="card__title-row">
+            <span class="card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            </span>
+            <h2 class="card__title">Ортодонтия</h2>
+          </div>
           <p class="card__text">Брекеты и элайнеры для ровной улыбки в любом возрасте.</p>
           <a class="card__link" href="services/orthodontics.html">Подробнее →</a>
         </article>
         <article class="card">
-          <h2 class="card__title">Имплантация</h2>
+          <div class="card__title-row">
+            <span class="card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
+            </span>
+            <h2 class="card__title">Имплантация</h2>
+          </div>
           <p class="card__text">Восстановление зубов с опорой на имплантаты проверенных систем.</p>
           <a class="card__link" href="services/implant.html">Подробнее →</a>
         </article>

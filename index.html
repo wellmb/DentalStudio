@@ -5,35 +5,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="DentalStudio — стоматология с акцентом на комфорт, точность и долгосрочный результат. Запишитесь на приём."
+      content="DentalStudio — стоматология в Москве: элайнеры, брекеты, имплантация, терапия. Онлайн-запись."
     />
-    <title>DentalStudio — стоматология в Москве</title>
+    <title>Главная | DentalStudio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages/index.css" />
   </head>
   <body data-root="" data-nav="home">
     <div id="site-header"></div>
 
     <main id="content" class="page-reveal">
-      <section class="hero">
-        <div class="wrap">
-          <p class="eyebrow">Стоматология для уверенной улыбки</p>
-          <h1>Клиника DentalStudio — современное лечение в спокойной атмосфере</h1>
-          <p class="lead">
-            Мы сочетаем точную диагностику, доказательные протоколы и внимательное отношение к пациентам. Ваш комфорт и
-            долгосрочный результат для нас в приоритете.
-          </p>
-          <div class="stack">
-            <a class="btn btn--primary" href="contact.html">Записаться на приём</a>
-            <a class="btn btn--ghost" href="services.html">Смотреть услуги</a>
+      <section class="hero-pro wrap" aria-labelledby="hero-title">
+        <div class="hero-pro__banner">
+          <div class="hero-pro__grid">
+            <div class="hero-pro__text">
+              <h1 id="hero-title" class="hero-pro__title">Элайнеры и ортодонтия премиум-класса</h1>
+              <p class="hero-pro__badge">От 19 000 ₽ в месяц по подписке — уточняйте условия у администратора</p>
+              <ul class="hero-pro__bullets">
+                <li>
+                  <span class="hero-pro__tooth" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 6 6 10 6 14c0 3 2 6 6 6s6-3 6-6c0-4-2-8-6-12z"/></svg>
+                  </span>
+                  3D-диагностика и план лечения на консультации
+                </li>
+                <li>
+                  <span class="hero-pro__tooth" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 6 6 10 6 14c0 3 2 6 6 6s6-3 6-6c0-4-2-8-6-12z"/></svg>
+                  </span>
+                  Рассрочка и поэтапная оплата на срок лечения
+                </li>
+                <li>
+                  <span class="hero-pro__tooth" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 6 6 10 6 14c0 3 2 6 6 6s6-3 6-6c0-4-2-8-6-12z"/></svg>
+                  </span>
+                  Более 10 лет заботы об улыбках наших пациентов
+                </li>
+              </ul>
+              <div class="hero-pro__actions">
+                <a class="btn btn--hero-primary" href="contact.html">Онлайн запись</a>
+                <a class="btn btn--hero-ghost" href="contact.html">Обратный звонок</a>
+              </div>
+            </div>
+            <div class="hero-pro__visual" aria-hidden="true">
+              <div class="hero-pro__visual-inner">
+                <div class="hero-pro__aligner"></div>
+                <div class="hero-pro__glow"></div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
+
+      <section class="section-intro wrap">
+        <h2 class="section-title-pro">
+          DentalStudio — <span class="section-title-pro__accent">вся стоматология в одном месте!</span>
+        </h2>
+        <div class="section-title-pro__scribble" aria-hidden="true"></div>
+      </section>
+
+      <nav class="service-tabs wrap" aria-label="Направления услуг">
+        <a class="service-tab is-active" href="services/orthodontics.html">Элайнеры</a>
+        <a class="service-tab" href="services/orthodontics.html">Брекеты</a>
+        <a class="service-tab" href="services.html">Ретенционные каппы</a>
+        <a class="service-tab" href="services.html">Диагностика</a>
+        <a class="service-tab" href="services/therapy.html">Терапия</a>
+        <a class="service-tab" href="services/implant.html">Имплантация</a>
+      </nav>
 
       <section class="section wrap">
         <h2>Кратко о главном</h2>

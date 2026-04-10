@@ -1,0 +1,75 @@
+/* Врачи (doctors.html) */
+
+/* Doctors */
+.doctor-card {
+  border-radius: var(--radius);
+  border: 1px solid var(--border-section);
+  background: #fff;
+  overflow: hidden;
+  box-shadow: var(--shadow-section);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.35s var(--ease-soft), box-shadow 0.4s var(--ease-soft);
+}
+
+.doctor-card:hover {
+  border-color: rgb(13 148 136 / 0.3);
+  box-shadow: var(--shadow-hover);
+}
+
+.doctor-photo {
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(145deg, var(--blue-soft), #f1f5f9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doctor-initials {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--blue-deep);
+  box-shadow: inset 0 2px 8px rgb(15 23 42 / 0.06);
+  border: 2px solid rgb(13 148 136 / 0.25);
+}
+
+.doctor-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.doctor-body h2 {
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+.doctor-role {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--blue-deep);
+}
+
+.doctor-bio {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.doctor-body .btn {
+  margin-top: 1.5rem;
+  align-self: flex-start;
+}
+
